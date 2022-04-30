@@ -1,0 +1,1 @@
+there's no point to have a wiki, just check the readme file!
